@@ -5,6 +5,7 @@ ChaosToolbox wiki Home
 ## Learning Document
 
 ### Xuedi Liu
+- [Kubernetes Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Kubernetes-Learning-Report-lxd)
 
 ### Weiqi Li
 
