@@ -1,5 +1,7 @@
 ## HomePage
 
+-[Home](https://github.com/XLab-Tongji/ChaosToolbox/wiki)
+
 ## Project document
 
 ## Learning Document
