@@ -71,5 +71,4 @@ Master组件提供集群的管理控制中心。
 - 生态系统：在接口层之上的庞大容器集群管理调度的生态系统，可以划分为两个范畴
 
   - Kubernetes外部：日志、监控、配置管理、CI、CD、Workflow、FaaS、OTS应用、ChatOps等
-
   - Kubernetes内部：CRI、CNI、CVI、镜像仓库、Cloud Provider、集群自身的配置和管理等
