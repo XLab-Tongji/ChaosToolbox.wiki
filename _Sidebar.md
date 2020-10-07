@@ -1,6 +1,6 @@
 ## HomePage
 
--[Home](https://github.com/XLab-Tongji/ChaosToolbox/wiki)
+- [Home](https://github.com/XLab-Tongji/ChaosToolbox/wiki)
 
 ## Project document
 
