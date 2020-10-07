@@ -3,3 +3,15 @@
 ## Project document
 
 ## Learning Document
+
+### Xuedi Liu
+- [Kubernetes Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Kubernetes-Learning-Report-lxd)
+- [Docker Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Docker-Learning-Report-lxd)
+
+### Weiqi Li
+
+- [Kubernetes Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Kubernetes-Learning-Report-lwq)
+
+### Wenying Nan
+
+- [Kubernetes Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Kubernetes-Learning-Report-nwy)
