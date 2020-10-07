@@ -5,6 +5,7 @@
 - Kubernetes的目标是让部署容器化的应用简单并且高效，它提供了应用部署，规划，更新，维护的一种机制
 
 ## Kubernetes设计架构
+
 ![](https://d33wubrfki0l68.cloudfront.net/7016517375d10c702489167e704dcb99e570df85/7bb53/images/docs/components-of-kubernetes.png)
 
 - 我们把服务分为运行在工作节点上的服务和组成集群级别控制板的服务。
@@ -57,6 +58,37 @@ Master组件提供集群的管理控制中心。
  - supervisord：一个轻量级的监控系统，用于保障kubelet和docker运行。
 
  - fluentd：一个守护进程。
+
+### Pod
+
+- Pod是可以在 Kubernetes 中创建和管理的、最小的可部署的计算单元。
+
+- Pod 的共享上下文包括一组 Linux 名字空间、控制组（cgroup）和可能一些其他的隔离 方面，即用来隔离 Docker 容器的技术。
+
+- Kubernetes 集群中的 Pod 主要有两种用法：
+
+  - 运行单个容器的 Pod。
+
+  - 运行多个协同工作的容器的 Pod。
+
+### Service
+
+- Service通常是通过Label Selector访问到一组 Pod。
+
+- 一个 Service 在 Kubernetes 中是一个 REST 对象，和 Pod 类似。 像所有的 REST 对象一样， Service 定义可以基于 POST 方式，请求 apiserver 创建新的实例。
+
+- Service 能够将一个接收端口映射到任意的 targetPort。
+
+### Volume
+
+- Volume对象解决以下两个问题：
+  - 当容器崩溃时，kubelet 将重新启动容器，容器中的文件将会丢失——因为容器会以干净的状态重建。 
+  - 当在一个 Pod 中同时运行多个容器时，常常需要在这些容器之间共享文件。
+- 卷的核心是包含一些数据的目录，Pod 中的容器可以访问该目录。 
+
+### Namespace
+- 当团队或项目中具有许多用户时，可以考虑使用Namespace来区分。
+
 ### 分层架构
 ![](https://feisky.gitbooks.io/kubernetes/content/architecture/images/14937095836427.jpg)
 
