@@ -145,7 +145,7 @@ ls /data
 docker ps -a
 ```
 
-然后执行如下命令[[?](https://cloud.tencent.com/developer/labs/lab/10054#stage-2-step-3-icon)]，保存镜像：
+然后执行如下命令，保存镜像：
 
 ```bash
 docker commit -m="备注" 你的CONTAINER_ID 你的IMAGE
