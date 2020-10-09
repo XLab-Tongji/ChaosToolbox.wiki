@@ -11,6 +11,7 @@ ChaosToolbox wiki Home
 ### Weiqi Li
 
 - [Kubernetes Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Kubernetes-Learning-Report-lwq)
+- [Docker Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Docker-Learning-Report-lwq)
 
 ### Wenying Nan
 
