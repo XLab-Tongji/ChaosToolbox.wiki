@@ -1,4 +1,3 @@
-# 混沌工程与Chaosblade-operator
 ## 混沌工程Chaos Engineering
 **参考书**：*Chaos Engineering   
 by Casey Rosenthal, Lorin Hochstein, Aaron Blohowiak, Nora Jones, Ali Basiri*
