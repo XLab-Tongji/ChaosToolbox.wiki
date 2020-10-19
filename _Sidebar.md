@@ -18,7 +18,7 @@
 
 - [Kubernetes Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Kubernetes-Learning-Report-nwy)
 - [Docker Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Docker-Learning-Report-nwy)
-- [Prometheus-Grafana-learning-report]()
+- [Prometheus+Grafana learning report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Prometheus-Grafana-learning-report)
 
 ### Xiaoyu Qi
 - [Kubernetes Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Kubernetes-Learning-Report-qxy)
