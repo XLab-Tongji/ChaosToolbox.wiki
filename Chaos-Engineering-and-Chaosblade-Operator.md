@@ -434,7 +434,7 @@ blade destroy 6fa04946baf42920
 ```
 
 ##### blade create cpu load   创建 CPU 负载的混沌实验
-介绍
+介绍  
 CPU 相关的混沌实验包含 CPU 满载，可以指定核数、具体核满载或者总 CPU 负载百分比。
 
 旨在 CPU 在特定负载下，验证服务质量、监控告警、流量调度、弹性伸缩等能力。
@@ -452,7 +452,7 @@ load、fullload、fl 命令都可以，即 blade create cpu load、blade create 
 
 ##### blade create disk burn  磁盘读写 io 负载实验
 
-介绍
+介绍  
 提升磁盘读写 io 负载，可以指定受影响的目录，也可以通过调整读写的块大小提升 io 负载。
 
 验证磁盘 io 高负载下对系统服务的影响，比如监控告警、服务稳定性等。
@@ -467,7 +467,7 @@ load、fullload、fl 命令都可以，即 blade create cpu load、blade create 
 ```
 
 ##### blade create disk fill  磁盘填充混沌实验
-介绍
+介绍  
 模拟磁盘填充，可以指定填充的目录和填充大小。
 验证磁盘满下对系统服务的影响，比如监控告警、服务稳定性等。
 参数
@@ -480,7 +480,7 @@ load、fullload、fl 命令都可以，即 blade create cpu load、blade create 
 --timeout string   设定运行时长，单位是秒，通用参数
 ```
 ##### blade create mem load  内存占用
-介绍
+介绍  
 指定内存占用，
 注意，此场景触发内存占用满，即使指定了 --timeout 参数，也可能出现通过 blade 工具无法恢复的情况，可通过重启机器解决！！！推荐指定内存百分比！
 
@@ -497,7 +497,7 @@ load、fullload、fl 命令都可以，即 blade create cpu load、blade create 
 
 ##### blade create network delay 网络延迟实验场景
 
-介绍
+介绍  
 可以指定网卡、本地端口、远程端口、目标 IP 延迟。
 需要特别注意，如果不指定端口、ip 参数，而是整个网卡延迟，切记要添加 --timeout 参数或者 --exclude-port 参数，前者是指定运行时间，自动停止销毁实验，后者是指定排除掉的延迟端口，两者都是防止因延迟时间设置太长，造成机器无法连接的情况，如果真实发生此问题，重启机器即可恢复。
 
@@ -530,7 +530,7 @@ tc qdisc del dev eth0 root
 
 ##### blade create network dns  篡改 dns 域名解析实验场景
 
-介绍
+介绍  
 此实验会修改本地的 hosts，篡改域名地址映射。
 
 网络丢包场景主要验证域名解析异常的情况下，系统的自我容错能力。
@@ -543,7 +543,7 @@ tc qdisc del dev eth0 root
 ```
 
 ##### blade create network loss  网络丢包实验场景
-介绍
+介绍  
 可以指定网卡、本地端口、远程端口、目标 IP 丢包。需要特别注意，如果不指定端口、ip 参数，而是整个网卡丢包，切记要添加 --timeout 参数或者 --exclude-port 参数，前者是指定运行时间，自动停止销毁实验，后者是指定排除掉的丢包端口。
 网络丢包场景主要验证网络异常的情况下，系统的自我容错能力。
 参数
@@ -560,7 +560,7 @@ tc qdisc del dev eth0 root
 --timeout string          设定运行时长，单位是秒，通用参数
 ```
 ##### blade create network corrupt  网络包损坏实验场景
-介绍
+介绍  
 可以指定网卡、本地端口、远程端口、目标 IP 包损坏。需要特别注意，如果不指定端口、ip 参数，而是整个网卡包损坏，切记要添加 --timeout 参数或者 --exclude-port 参数，前者是指定运行时间，自动停止销毁实验，后者是指定排除掉的延迟端口，
 
 参数
@@ -580,7 +580,7 @@ tc qdisc del dev eth0 root
 
 ##### blade create network reorder 网络包重排序实验场景
 
-介绍
+介绍  
 可以指定网卡、本地端口、远程端口、目标 IP 包重排。需要特别注意，如果不指定端口、ip 参数，而是整个网卡包重复，切记要添加 --timeout 参数或者 --exclude-port 
 
 
@@ -603,7 +603,7 @@ tc qdisc del dev eth0 root
 ```
 
 ##### blade create network duplicate 网络包重复实验场景
-介绍
+介绍  
 可以指定网卡、本地端口、远程端口、目标 IP 包重复。需要特别注意，如果不指定端口、ip 参数，而是整个网卡包重复，切记要添加 --timeout 参数或者 --exclude-port 参数，
 
 
@@ -623,7 +623,7 @@ tc qdisc del dev eth0 root
 ```
 
 ##### blade create network occupy 网络本地端口占用
-介绍
+介绍  
 本地端口占用，验证端口已被占用的情况下，使用此端口的业务容错能力
 
 参数
@@ -634,7 +634,7 @@ tc qdisc del dev eth0 root
 ```
 
 ##### blade create process kill 杀进程
-介绍
+介绍  
 此实验会指定进程号杀掉进程。支持命令行或者命令中进程匹配。
 
 此实验可以验证程序的自愈能力，或者服务进程不存在时，系统的容错能力。
@@ -649,7 +649,7 @@ tc qdisc del dev eth0 root
 ```
 
 ##### blade create process stop  暂停进程
-介绍
+介绍  
 此实验会暂停进程。支持命令行或者命令中进程匹配。
 此实验可以验证程序 Hang 时，系统的容错能力。
 参数
@@ -662,7 +662,7 @@ tc qdisc del dev eth0 root
 ##### blade create script delay 
 shell 脚本函数执行延迟
 
-介绍
+介绍  
 通过指定脚本和函数执行延迟场景。
 
 参数
@@ -677,7 +677,7 @@ shell 脚本函数执行延迟
 
 shell 脚本函数执行退出
 
-介绍
+介绍  
 通过指定脚本和函数执行退出场景。
 
 参数
@@ -690,7 +690,7 @@ shell 脚本函数执行退出
 ```
 
 #### blade create docker
-介绍
+介绍  
 创建 docker 相关的混沌实验，比如杀容器，容器网络延迟、丢包，杀容器里的进程等，不同的场景依赖的参数不同，目前支持以下实验场景：
 
 ​* blade create docker container 容器自身场景，比如杀容器
@@ -702,10 +702,10 @@ shell 脚本函数执行退出
 ​* blade create docker process 容器内进程场景
 
 ##### blade create docker container
-介绍
+介绍  
 此命令主要执行 container 资源自身的场景，比如删容器
 
-命令
+命令  
 支持场景命令如下
 ```
 blade create docker container remove 删除容器 
@@ -719,10 +719,10 @@ blade create docker container remove 删除容器
 删除容器后，执行 blade destroy UID 命令不会恢复容器，需要靠容器自身的管理拉起！
 
 ##### blade create docker cpu
-介绍
+介绍  
 容器内 CPU 负载实验场景，同基础资源的 CPU 场景
 
-命令
+命令  
 支持 CPU 场景命令如下：
 ```
 blade create docker cpu load 容器内 CPU 负载场景，同 blade create cpu load​
@@ -738,10 +738,10 @@ blade create docker cpu load 容器内 CPU 负载场景，同 blade create cpu l
 
 ##### blade create docker network
 
-介绍
+介绍  
 容器内网络实验场景，同基础资源的网络场景
 
-命令
+命令  
 支持的网络场景命令如下：
 ```
 blade create docker network delay 容器网络延迟，同 blade create network delay​
@@ -759,10 +759,10 @@ blade create docker network dns 容器内域名访问异常，同 blade create n
 ```
 
 ##### blade create docker process
-介绍
+介绍  
 容器内进程场景，同基础资源进程场景
 
-命令
+命令  
 支持的进程场景如下：
 ```
 blade create docker process kill， 杀容器内指定的进程，同 blade create process kill​
@@ -780,7 +780,7 @@ blade create docker process stop，挂起容器内指定的进程，同 blade cr
 
 ##### blade create k8s
 
-介绍
+介绍  
 创建 kubernetes 相关的实验场景，除了使用 blade 命令创建场景外，还可以将实验使用 yaml 文件描述，使用 kubectl 命令执行。目前支持的实验场景如下：
 ```
 ​blade create k8s node-cpu Node 节点 CPU 负载场景
@@ -807,7 +807,7 @@ blade create docker process stop，挂起容器内指定的进程，同 blade cr
 ```
 
 ##### blade prepare jvm
-介绍
+介绍  
 挂载 java agent，执行 java 实验场景必要步骤
 
 参数
@@ -820,7 +820,7 @@ blade create docker process stop，挂起容器内指定的进程，同 blade cr
 ```
 
 ##### blade create jvm
-介绍
+介绍  
 jvm 本身相关场景，以及可以指定类，方法注入延迟、返回值、异常故障场景，也可以编写 groovy 和 java 脚本来实现复杂的场景。目前支持的场景如下
 ```
 blade create jvm CodeCacheFilling 填充 jvm code cache
@@ -849,7 +849,7 @@ JVM 方法级别的故障场景通用参数：
 
 ##### blade create servlet
 
-介绍
+介绍 
 Servlet 是 Java 的 web 的接口规范，Java web 服务器都遵循此规范实现。本场景主要模拟 Java Web 请求延迟、异常场景。
 ```
 ​blade create servlet delay 请求延迟
@@ -874,7 +874,7 @@ servlet 通用参数
 
 后台启动 blade，会暴露出 web 服务，上层可通过 http 调用
 
-介绍
+介绍  
 在 server 模式下，blade 程序会对外暴露 web 服务，上层可通过 http 请求调用，请求格式是
 ```
  chaosblade?cmd=具体命令
@@ -897,7 +897,7 @@ start 命令参数
 
 查询混沌实验和混沌实验环境状态
 
-介绍
+介绍  
 查询混沌实验和混沌实验环境状态，可通过创建的混沌实验的 uid 或命令类型来查询混沌实验。 status 可以简写为 s，即 blade status 可以简写为 blade s。
 
 参数
