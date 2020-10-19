@@ -22,7 +22,7 @@ Master组件提供集群的管理控制中心。
 
    etcd是Kubernetes提供默认的存储系统，保存所有集群数据，使用时需要为etcd数据提供备份计划。
 
- - apiserver：提供资源操作的唯一入口，梯控认证、授权、访问控制、API注册和发现等机制
+ - apiserver：提供资源操作的唯一入口，提供认证、授权、访问控制、API注册和发现等机制
    
    用于暴露Kubernetes API。任何的资源请求/调用操作都是通过kube-apiserver提供的接口进行。
 
