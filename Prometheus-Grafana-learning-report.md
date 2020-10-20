@@ -74,7 +74,7 @@ Grafana支持许多不同的数据源。每个数据源都有一个特定的查�
 
 - 过滤器：Ad-hoc过滤器允许动态创建新的键/值过滤器，这些过滤器会自动应用于使用该数据源的所有查询。
 
-## 实验室环境Prometheus+Grafana的Dashboard
+## 实验室环境Prometheus+Grafana
 
 Prometheus+Grafana界面：10.60.38.181:31002 
 
