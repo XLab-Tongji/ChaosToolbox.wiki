@@ -73,3 +73,9 @@ Grafana支持许多不同的数据源。每个数据源都有一个特定的查�
 - 注释：使用来自不同数据源的丰富事件注释图表，将鼠标悬停在事件上会显示完整的事件元数据和标记；
 
 - 过滤器：Ad-hoc过滤器允许动态创建新的键/值过滤器，这些过滤器会自动应用于使用该数据源的所有查询。
+
+## 实验室环境Prometheus+Grafana的Dashboard
+
+Prometheus+Grafana界面：10.60.38.181:31002 
+
+监视内容包括集群，pod，workload，persistent volume，node等。
