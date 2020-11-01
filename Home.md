@@ -23,3 +23,4 @@ ChaosToolbox wiki Home
 - [Kubernetes Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Kubernetes-Learning-Report-qxy)
 - [Docker Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Docker-Learning-Report-qxy)
 - [Chaos Engineering and Chaosblade Operator](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Chaos-Engineering-and-Chaosblade-Operator)
+- [Istio Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Istio-Learning-Report)
