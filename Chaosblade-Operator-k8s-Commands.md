@@ -141,7 +141,7 @@ blade c k8s node-disk fill --names 192.168.199.35 --percent 80 --kubeconfig ~/.k
 Kubernetes pod resource's own scene, such as deleting pod.
 
 ```bash
-blade create k8s pod-pod
+blade create k8s pod-pod delete
 ```
 
 **example:**
@@ -155,6 +155,14 @@ blade create k8s pod-pod delete --labels name=carts --namespace sock-shop --evic
 | --labels      | carts     | Namespaces:[carts, catalogue, front-end, orders, payment, queue-master, rabbitmq, session-db, user, shipping] |
 | --evict-count | 2         | Limit the number of experiments in effect                    |
 
+```bash
+blade create k8s pod-pod delete --names front-end-858b4ff57-4lxrv --namespace sock-shop --evict-count 1 --kubeconfig ~/.kube/config
+```
+| Labels        | Example                   | Description                               |
+| ------------- | ------------------------- | ----------------------------------------- |
+| --namespace   | sock-shop                 |                                           |
+| --names       | front-end-858b4ff57-4lxrv | Target pod name                           |
+| --evict-count | 2                         | Limit the number of experiments in effect |
 
 
 ### Pod network delay scenario
