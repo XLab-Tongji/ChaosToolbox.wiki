@@ -84,7 +84,7 @@ blade create k8s node-network delay
 **example:**
 
 ```bash
-blade create k8s pod-network delay --time 3000 --offset 1000 --interface eth0 --local-port 6379 --names front-end-192.168.199.32 --kubeconfig ~/.kube/config
+blade create k8s node-network delay --time 3000 --offset 1000 --interface eth0 --local-port 6379 --names front-end-192.168.199.32 --kubeconfig ~/.kube/config
 ```
 
 | Labels       | Example        | Description                                  |
