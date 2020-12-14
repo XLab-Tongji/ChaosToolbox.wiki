@@ -9,6 +9,7 @@
 ### Xuedi Liu
 - [Kubernetes Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Kubernetes-Learning-Report-lxd)
 - [Docker Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Docker-Learning-Report-lxd)
+- [Problems encountered during installing k8s using jump server and kubeasz](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Problems-encountered-during-installing-k8s-using-jump-server-and-kubeasz)
 
 ### Weiqi Li
 
