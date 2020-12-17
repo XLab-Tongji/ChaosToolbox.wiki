@@ -205,7 +205,7 @@ blade create k8s pod-network delay --time 3000 --offset 1000 --interface eth0 --
 | --names      | front-end-858b4ff57-5dvn8 | All names in namespace sock-shop             |
 
 
-### Network packet loss scenario
+### Pod network packet loss scenario
 
 Network card, local port, remote port and destination IP packet loss can be specified. The network packet loss scenario mainly verifies the self fault tolerance ability of the system when the network is abnormal.
 
