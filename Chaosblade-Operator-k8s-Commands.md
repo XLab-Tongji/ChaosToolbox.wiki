@@ -94,7 +94,25 @@ blade create k8s node-network delay --time 3000 --offset 1000 --interface eth0 -
 | --local-port | 6379           |                                              |
 | --names      | 192.168.199.32 | All names of nodes                           |
 
+### Node network packet loss scenario
 
+Network card, local port, remote port and destination IP packet loss can be specified. The network packet loss scenario mainly verifies the self fault tolerance ability of the system when the network is abnormal.
+
+```bash
+blade create k8s node-network loss
+```
+
+**example:**
+
+```bash
+blade create k8s node-network loss --percent 70 --interface enp2s0 --names 192.168.199.33 --kubeconfig ~/.kube/config
+```
+
+| Labels      | Example        | Description                                                  |
+| ----------- | -------------- | ------------------------------------------------------------ |
+| --percent   | 70             | Packet loss percentage, which is a positive integer in[0,100] |
+| --interface | enp2s0         |                                                              |
+| --names     | 192.168.199.33 | All names of nodes                                           |
 
 ### Kill / Stop process on the node
 
