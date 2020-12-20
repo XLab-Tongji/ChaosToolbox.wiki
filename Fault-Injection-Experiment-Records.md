@@ -43,38 +43,38 @@ blade create k8s node-network delay
 blade create k8s node-network delay --time 3000 --offset 1000 --interface cni0 --names 192.168.199.32 --kubeconfig ~/.kube/config
 ```
 
-| interface    | Valid |      | name           |
-| ------------ | ----- | ---- | -------------- |
-| enp2s0       | y     |      | 192.168.199.31 |
-| enp3s0       | n     |      |                |
-| flannel.1    | n     |      |                |
-| lo           | n     |      |                |
-| vethfe3a0db9 | n     |      |                |
-| ztwfukziuw   | n     |      |                |
-| enp2s0       | n     |      | 192.168.199.32 |
-| enp3s0       | y     |      |                |
-| flannel.1    | n     |      |                |
-| lo           | n     |      |                |
-| vethfe3a0db9 | n     |      |                |
-| ztwfukziuw   | n     |      |                |
-| enp2s0       | n     |      | 192.168.199.33 |
-| enp3s0       | y     |      |                |
-| flannel.1    | n     |      |                |
-| lo           | n     |      |                |
-| vethfe3a0db9 | n     |      |                |
-| ztwfukziuw   | n     |      |                |
-| enp2s0       | n     |      | 192.168.199.34 |
-| enp3s0       | y     |      |                |
-| flannel.1    | n     |      |                |
-| lo           | n     |      |                |
-| vethfe3a0db9 | n     |      |                |
-| ztwfukziuw   | n     |      |                |
-| enp2s0       | y     |      | 192.168.199.35 |
-| enp3s0       | n     |      |                |
-| flannel.1    | n     |      |                |
-| lo           | n     |      |                |
-| vethfe3a0db9 | n     |      |                |
-| ztwfukziuw   | n     |      |                |
+| interface    | Valid | name           |
+| ------------ | ----- | -------------- |
+| enp2s0       | y     | 192.168.199.31 |
+| enp3s0       | n     |                |
+| flannel.1    | n     |                |
+| lo           | n     |                |
+| vethfe3a0db9 | n     |                |
+| ztwfukziuw   | n     |                |
+| enp2s0       | n     | 192.168.199.32 |
+| enp3s0       | y     |                |
+| flannel.1    | n     |                |
+| lo           | n     |                |
+| vethfe3a0db9 | n     |                |
+| ztwfukziuw   | n     |                |
+| enp2s0       | n     | 192.168.199.33 |
+| enp3s0       | y     |                |
+| flannel.1    | n     |                |
+| lo           | n     |                |
+| vethfe3a0db9 | n     |                |
+| ztwfukziuw   | n     |                |
+| enp2s0       | n     | 192.168.199.34 |
+| enp3s0       | y     |                |
+| flannel.1    | n     |                |
+| lo           | n     |                |
+| vethfe3a0db9 | n     |                |
+| ztwfukziuw   | n     |                |
+| enp2s0       | y     | 192.168.199.35 |
+| enp3s0       | n     |                |
+| flannel.1    | n     |                |
+| lo           | n     |                |
+| vethfe3a0db9 | n     |                |
+| ztwfukziuw   | n     |                |
 
 **Summary:**
 
