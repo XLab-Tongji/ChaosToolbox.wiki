@@ -75,7 +75,6 @@ blade create k8s node-network delay --time 3000 --offset 1000 --interface cni0 -
 | lo           | n     |      |                |
 | vethfe3a0db9 | n     |      |                |
 | ztwfukziuw   | n     |      |                |
-|              |       |      |                |
 
 **Summary:**
 
@@ -106,11 +105,11 @@ blade create k8s node-network loss --percent 70 --interface enp2s0 --names 192.1
 
 interface: enp2s0
 
-| Percent | Performance            |      |
-| ------- | ---------------------- | ---- |
-| 50      | a slight latency       |      |
-| 60      | a significant latency  |      |
-| 65      | the node does not work |      |
+| Percent | Performance            |
+| ------- | ---------------------- |
+| 50      | a slight latency       |
+| 60      | a significant latency  | 
+| 65      | the node does not work | 
 
 ### Kill / Stop process on the node
 
