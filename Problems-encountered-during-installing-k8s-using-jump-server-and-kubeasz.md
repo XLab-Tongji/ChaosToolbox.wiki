@@ -44,7 +44,7 @@
 
     这个错误是由于kubelet版本更新 这个参数不再支持了报错。所以去原文件中找部署kubelet的位置。
 
-    在部署kubelet的文件 `roles/kube-master/templates/kube-apiserver.service.j2`中找到该命令
+    在部署kubelet的文件  `roles/kube-node/templates/kubelet.service.j2`和 `roles/kube-master/templates/kube-apiserver.service.j2`中找到该命令
 
     ```python
     {% if KUBE_VER|float < 1.13 %}
@@ -74,3 +74,13 @@
     修改网络插件方法：在 `hosts` 文件中设置变量： `CLUSTER_NETWORK="kube-ovn"`
 
     原本的 `hosts` 文件中`CLUSTER_NETWORK` 设置的值为 `flannel`，但执行时会调用 `kube-ovn` 的命令，所以直接将`CLUSTER_NETWORK` 的值改为 `kube-ovn` 即可。
+
+4. 版本升级
+
+    现有版本为 `K8S_BIN_VER=1.15` 。
+
+    尝试升级至新版本：v1.19以上时，由于有新特性 `-service-account-issuer` 的更新，导致现有的部署脚本无法实现部署。
+
+    尝试更新为v1.19以下版本，出现以下报错： `Unable to update cni config: no valid networks found in /etc/cni/net.d`
+
+    由于k8s1.16后出现新特性同样不支持，暂时将k8s升级至1.15。
