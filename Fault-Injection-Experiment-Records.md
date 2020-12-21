@@ -7,22 +7,22 @@ The CPU load experiment scenario in kubernetes.
 blade create k8s node-cpu load
 ```
 
-**example:**
+**Example:**
 ```bash
 blade create k8s node-cpu load --evict-count 2 --cpu-percent 90 --names 192.168.199.32 --kubeconfig ~/.kube/config
 ```
 
-**parameter:** 
+**Parameter:** 
 
 --percent 90~99
 
 --names  192.168.199.31~192.168.199.35
 
-**performance：**
+**Performance：**
 
 In Prometheus, CPU usage is significantly higher. However, there was no significant impact.
 
-**reason Inquiry:**
+**Reason Inquiry:**
 
 CPU polling. CPU sends out queries at regular intervals, asking each peripheral in turn whether it needs its service, and then gives the service, and then asks the next peripheral when the service is finished. So the experiments have no significant impact.
 
@@ -37,7 +37,7 @@ The network delay scenario mainly verifies the self fault tolerance ability of t
 blade create k8s node-network delay
 ```
 
-**example:**
+**Example:**
 
 ```bash
 blade create k8s node-network delay --time 3000 --offset 1000 --interface cni0 --names 192.168.199.32 --kubeconfig ~/.kube/config
@@ -76,11 +76,11 @@ blade create k8s node-network delay --time 3000 --offset 1000 --interface cni0 -
 | vethfe3a0db9 | n     |                |
 | ztwfukziuw   | n     |                |
 
-**summary:**
+**Summary:**
 
 For 192.168.199.31 and 192.168.199.35, NIC is enp2s0. For else, NiC is enp3s0.
 
-**performance：**
+**Performance：**
 
 Significant latency according to time.
 
@@ -94,7 +94,7 @@ Network card, local port, remote port and destination IP packet loss can be spec
 blade create k8s node-network loss
 ```
 
-**example:**
+**Example:**
 
 ```bash
 blade create k8s node-network loss --percent 70 --interface enp2s0 --names 192.168.199.33 --kubeconfig ~/.kube/config
@@ -119,7 +119,7 @@ blade create k8s node-process kill
 blade create k8s node-process stop
 ```
 
-**example:**
+**Example:**
 ```bash
 blade create k8s node-process kill --process redis-server --names 192.168.199.35 --kubeconfig ~/.kube/config
 blade create k8s node-process stop --process redis-server --names 192.168.199.35 --kubeconfig ~/.kube/config
@@ -139,7 +139,7 @@ kill -9 6
 kubectl get pods -n -sock-shop
 ```
 
-**performance:**
+**Performance:**
 
 The container of the pod restarts, and the restart number plus 1. 
 
@@ -153,7 +153,7 @@ Kubernetes pod resource's own scene, such as deleting pod.
 blade create k8s pod-pod
 ```
 
-**example:**
+**Example:**
 
 ```bash
 blade create k8s pod-pod delete --labels name=carts --namespace sock-shop --evict-count 2 --kubeconfig ~/.kube/config
@@ -161,6 +161,6 @@ blade create k8s pod-pod delete --labels name=carts --namespace sock-shop --evic
 
 --namespaces carts, catalogue, front-end, orders, payment, queue-master, rabbitmq, session-db, user, shipping
 
-**performance:**
+**Performance:**
 
 For the pod with the corresponding name, the status changes to terminating, then disappears，and a new pod appears with a new pod name.
