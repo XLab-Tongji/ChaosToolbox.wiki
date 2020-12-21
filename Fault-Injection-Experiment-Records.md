@@ -18,11 +18,11 @@ blade create k8s node-cpu load --evict-count 2 --cpu-percent 90 --names 192.168.
 
 --names  192.168.199.31~192.168.199.35
 
-**Experience：**
+**performance：**
 
 In Prometheus, CPU usage is significantly higher. However, there was no significant impact.
 
-**Reason Inquiry:**
+**reason Inquiry:**
 
 CPU polling. CPU sends out queries at regular intervals, asking each peripheral in turn whether it needs its service, and then gives the service, and then asks the next peripheral when the service is finished. So the experiments have no significant impact.
 
@@ -76,11 +76,11 @@ blade create k8s node-network delay --time 3000 --offset 1000 --interface cni0 -
 | vethfe3a0db9 | n     |                |
 | ztwfukziuw   | n     |                |
 
-**Summary:**
+**summary:**
 
 For 192.168.199.31 and 192.168.199.35, NIC is enp2s0. For else, NiC is enp3s0.
 
-**Experience：**
+**performance：**
 
 Significant latency according to time.
 
@@ -139,9 +139,9 @@ kill -9 6
 kubectl get pods -n -sock-shop
 ```
 
-**experience:**
+**performance:**
 
-The pod restarts, and the restarts number plus 1. 
+The container of the pod restarts, and the restart number plus 1. 
 
 ## Pod Operation
 
@@ -161,6 +161,6 @@ blade create k8s pod-pod delete --labels name=carts --namespace sock-shop --evic
 
 --namespaces carts, catalogue, front-end, orders, payment, queue-master, rabbitmq, session-db, user, shipping
 
-**experience:**
+**performance:**
 
 For the pod with the corresponding name, the status changes to terminating, then disappears，and a new pod appears with a new pod name.
