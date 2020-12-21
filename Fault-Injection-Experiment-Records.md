@@ -142,3 +142,25 @@ kubectl get pods -n -sock-shop
 **experience:**
 
 The pod restarts, and the restarts number plus 1. 
+
+## Pod Operation
+
+### Delete pod
+
+Kubernetes pod resource's own scene, such as deleting pod.
+
+```bash
+blade create k8s pod-pod
+```
+
+**example:**
+
+```bash
+blade create k8s pod-pod delete --labels name=carts --namespace sock-shop --evict-count 2 --kubeconfig ~/.kube/config
+```
+
+--namespaces carts, catalogue, front-end, orders, payment, queue-master, rabbitmq, session-db, user, shipping
+
+**experience:**
+
+For the pod with the corresponding name, the status changes to terminating, then disappears，and a new pod appears with a new pod name.
