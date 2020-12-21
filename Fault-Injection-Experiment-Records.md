@@ -82,8 +82,7 @@ For 192.168.199.31 and 192.168.199.35, NIC is enp2s0. For else, NiC is enp3s0.
 
 **Performance：**
 
-Significant latency according to time.
-
+There is a significant lantency according to the set time.
 
 
 ### Node network packet loss scenario
@@ -141,7 +140,7 @@ kubectl get pods -n -sock-shop
 
 **Performance:**
 
-The container of the pod restarts, and the restart number plus 1. 
+The container of the pod restarts, and the restarts number plus 1. 
 
 ## Pod Operation
 
