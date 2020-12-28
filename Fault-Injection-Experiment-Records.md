@@ -142,6 +142,21 @@ kubectl get pods -n -sock-shop
 
 The container of the pod restarts, and the restarts number plus 1. 
 
+### Node disk population
+
+Simulate disk population, you can specify the directory and size of the population.
+```bash
+blade create k8s node-disk fill
+```
+
+**example:**
+```bash
+blade c k8s node-disk fill --names 192.168.199.35 --percent 80 --kubeconfig ~/.kube/config
+```
+**Performance:**
+
+Disk occupancy becomes higher, but it is with no significant impact.
+
 ## Pod Operation
 
 ### Delete pod
