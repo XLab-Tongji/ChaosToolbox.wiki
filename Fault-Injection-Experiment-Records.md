@@ -130,6 +130,24 @@ interface: enp2s0
 | 60      | a significant latency  | 
 | 65      | the node does not work | 
 
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/ruAMsa53pVQWN7FLK88i5vxyQkAHARSVVQa9MKqzR7rSDNXCC3PzKutzs*2yaYEgDcQ5winLHQeIYbXWHRyEYZOExet22O6sc7CL8o7ygaQ!/b&bo=fwNcAQAAAAADBwM!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mceqO5J51rhdRxow.qAcObNnHv4HGc4dqE*DA6hhrYq997dEu3D1O1Upg3Z7mPZhEeDBb7KoC8PEd13iVUCnNIK4!/b&bo=bwNdAQAAAAADFwI!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mceqO5J51rhdRxow.qAcObNlQl6.PwF0IjXh6NVNdvZs5XfEdBhyfw1olWGx9HgPrROMebfqGIwQABSSevZ6d77A!/b&bo=eANTAQAAAAADFxs!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcSWuHYcxscfpmzCExa0cxHKaMDH2Ahdgy5qNTVVbanqC*EcDHHyK5miU5aTahEko5qrFLP.bPaC68WW159iXe8A!/b&bo=dQNfAQAAAAADFxo!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcSWuHYcxscfpmzCExa0cxHJWvK6ObJgDHg3AS0hEbx3RVKRPZHq4InC6ycPoFXB67RR8KVxoegeQOWeVmrdREr4!/b&bo=dwNWAQAAAAADFxE!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcSWuHYcxscfpmzCExa0cxHIlu*B9EyaDmkzEWVm61sbQW2KQ69UvwJGqje.A*BJ3*zgI8T8g4mawvMnu3p3xXYk!/b&bo=JwNWAQAAAAADF0E!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcSWuHYcxscfpmzCExa0cxHIPw1TEA.DHtFOwA2nuNxH6RISIawdIze0YOaM15Bp6xqIs0IOuWhT3h3e4GlhUDBU!/b&bo=egNVAQAAAAADFx8!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcfq8v3qGS9GETs*gBsqtzlFJ9KPnXmC2X0cRLEn2ByR3fhGCcTc1clbGAtdPMe0Nbtpu0hmvNUN2tXFdcBGInuA!/b&bo=QwNlAQAAAAADFxY!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcfq8v3qGS9GETs*gBsqtzlHwUJhYaj1fTXxkG3*wTbPWMrD89GWVJBALHs4wHCfpP7VzDnGGnarHbME*2rZlpB8!/b&bo=DQNjAQAAAAADF14!&rf=viewer_4)
+
 ### Kill / Stop process on the node
 
 Kubernetes node process related scenarios
