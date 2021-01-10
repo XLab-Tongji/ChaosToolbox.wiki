@@ -30,6 +30,14 @@ In Prometheus, CPU usage is significantly higher. However, there was no signific
 
 ![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcSqBk7kacu1pgBi48jW.uwb815A4WNDr2*zNOPSld0UCi4KQQndn5d238FdIwHMQ79JKsDgq8xGOAHj4Q10Yfko!/b&bo=bwVZAQAAAAADFwA!&rf=viewer_4)
 
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcVSq.yXAo2Bit2.5g4.Q19BLeZ1RVxGkLuDnqg4yfMOQrnLIgCy8pL6qkk2*Eqh4CA2X3K5INkK5*9l8*7WdmWk!/b&bo=hwNRAQAAAAADF.Y!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mceqO5J51rhdRxow.qAcObNnUVOAXpsVZ9rd0Dbh4RrvBnVdKRNeQv4nIZ9.e241uebY9Wg0VTgAOTDHrXwcilMk!/b&bo=aQNXAQAAAAADFw4!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mceqO5J51rhdRxow.qAcObNl0sQk1egzqut6SO53OWRyDJcUzBs3rA9NEBHn20loqx2QVZygG6o2Oj8XqWxKsfjU!/b&bo=ZQNTAQAAAAADFwY!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mceqO5J51rhdRxow.qAcObNngsoLKdujX54WrvFIbIUSzAdlukB4n0oZ3TxLxSY4pMOkf1RksxviU70eFk5N3nrQ!/b&bo=cgNPAQAAAAADFw0!&rf=viewer_4)
+
 **Reason Inquiry:**
 
 CPU polling. CPU sends out queries at regular intervals, asking each peripheral in turn whether it needs its service, and then gives the service, and then asks the next peripheral when the service is finished. So the experiments have no significant impact.
