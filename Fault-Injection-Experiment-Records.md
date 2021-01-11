@@ -195,6 +195,18 @@ blade c k8s node-disk fill --names 192.168.199.35 --percent 80 --kubeconfig ~/.k
 
 Disk occupancy becomes higher, but it is with no significant impact.
 
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/ruAMsa53pVQWN7FLK88i5njCBsuqjDYuswHa.kWvoQosOFhudqJJ3McnhJ.1pmtPCAxYe0g0Abke7CtsCJpLq48A7QU1zKXCoCUQLuG*0zg!/b&bo=fgNcAQAAAAADBwI!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcV8BbtImXm70E59XGxrMk8WWxWZlZo.4t0jTyS92SpgHQ.eFSQjrDlZOK4QPVPAZNzphKsvKZ375Z3qJrbbu6nA!/b&bo=ggNaAQAAAAADF.g!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcV8BbtImXm70E59XGxrMk8XoOebWd81NFk896**MxFWFkPzbzXKvLMldglVGK8vdkkxPwooG2YgE.3qYKs8SMgs!/b&bo=fANWAQAAAAADFxo!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcV8BbtImXm70E59XGxrMk8WtN*noQCOE3NILxPN37ZM93z1bnUp2QKBbRsQRZrFYVlstkDKgGNo8w8qgp7pak74!/b&bo=fwNPAQAAAAADFwA!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcV8BbtImXm70E59XGxrMk8WpB5L4pi86GL57H4.UGYSn65DWao0ze.wVfcd62XLlKhvi8ve*gRhKeNtaWDLFtKU!/b&bo=gQNUAQAAAAADF.U!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcfAxqUGgZJ.iFmZigJSfSt3*ofGmr2f9AVxMKIRJp0tey9rasNdl2*z*st2p52muHiOI*NUsQsPxVezSOgH25rQ!/b&bo=fgNUAQAAAAADFxo!&rf=viewer_4)
+
 ## Pod Operation
 
 ### Delete pod
