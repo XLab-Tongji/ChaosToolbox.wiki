@@ -60,7 +60,7 @@ blade create k8s node-network delay
 **Example:**
 
 ```bash
-blade create k8s node-network delay --time 3000 --offset 1000 --interface cni0 --names 192.168.199.32 --kubeconfig ~/.kube/config
+blade create k8s node-network delay --time 3000 --offset 1000 --interface enp2s0 --names 192.168.199.32 --kubeconfig ~/.kube/config
 ```
 
 | interface    | Valid | name           |
@@ -103,7 +103,23 @@ For 192.168.199.31 and 192.168.199.35, NIC is enp2s0. For else, NiC is enp3s0.
 **Performance：**
 
 There is a significant lantency according to the set time.
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/ruAMsa53pVQWN7FLK88i5pKzK6J0qAeGvBQALjiezuAHU6D8*4PWL14z6Nf4HUJ5e9TntGoQlX*NYIE*68L98vXUdn6taLR506ps*IiETFI!/b&bo=fgNbAQAAAAADBwU!&rf=viewer_4)
 
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mceqO5J51rhdRxow.qAcObNnRx93eaOg9tssG3MPXRMi6eq*fIOXXOGKvPY9SSsjWHDzebRXJ6ykMdA3e45LHVS8!/b&bo=gwNWAQAAAAADF.U!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mceqO5J51rhdRxow.qAcObNl2XJc9eA8EwvZbH0w3TVLJoRDZ1yw.2jB316VuH8y0y0rI8sq1QU0vYZ2Q6MxdMXg!/b&bo=egNNAQAAAAADFwc!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mceqO5J51rhdRxow.qAcObNlyRsiHtqrAv1JbSQsYST2Ad5J105I8820eHBq5sR3dsqgjyhXCFD54Y5A0xowoQpM!/b&bo=bwNUAQAAAAADFws!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mceqO5J51rhdRxow.qAcObNkN2P*1x3Ok*x9*X8LAfkEILdQDsYMHNc0c9P91ZifQM2Y8uX4cMutBhQgf7zT3G0c!/b&bo=ewNaAQAAAAADFxE!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcSWuHYcxscfpmzCExa0cxHLGO*vuPtjANmVu0nmO1ELKtL.7yg9V706kh47lmcxCBik7ALwbTjAW0Lvk*MBNVn4!/b&bo=cwNXAQAAAAADFxQ!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcSWuHYcxscfpmzCExa0cxHIJLPMQhbBhTrMMiexwhl1z4KWEGLzijInyi6ifZBlmagsOJ4PmDTDLMaDyQeBPY3I!/b&bo=fQNcAQAAAAADFxE!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcSWuHYcxscfpmzCExa0cxHKRZi*2hNUz4Uwl5n9fUnNUqlVmjRfOxf9f62uT4r7ftVlB40LC8UKKskFdcVwrHwU!/b&bo=fgNVAQAAAAADFxs!&rf=viewer_4)
+
+![](http://m.qpic.cn/psc?/e74bf0b8-053a-4259-aa6b-9ac0dd332d35/45NBuzDIW489QBoVep5mcSWuHYcxscfpmzCExa0cxHJuGQPYcajvjOig7YEoO81H0GUfZnsZd6UreukxpxaMQG*.0OakWmlu9Yuc14b39Nw!/b&bo=egNPAQAAAAADFwU!&rf=viewer_4)
 
 ### Node network packet loss scenario
 
