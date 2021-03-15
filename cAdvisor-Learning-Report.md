@@ -66,3 +66,40 @@ prometheus --config.file=/etc/prometheus/prometheus.yml --storage.tsdb.path=/dat
 ```
 
 启动完成后，可以在Prometheus UI中查看到当前所有的target状态。
+
+当能够正常采集到cAdvisor的样本数据后，可以通过以下表达式计算容器的CPU使用率：
+
+```
+sum(irate(container_cpu_usage_seconds_total{image!=""}[1m])) without (cpu)
+```
+
+查询容器内存使用量（单位：字节）:
+
+```
+container_memory_usage_bytes{image!=""}
+```
+
+查询容器网络接收量速率（单位：字节/秒）：
+
+```
+sum(rate(container_network_receive_bytes_total{image!=""}[1m])) without (interface)
+```
+
+查询容器网络传输量速率（单位：字节/秒）：
+
+```
+sum(rate(container_network_transmit_bytes_total{image!=""}[1m])) without (interface)
+```
+
+查询容器文件系统读取速率（单位：字节/秒）：
+
+```
+sum(rate(container_fs_reads_bytes_total{image!=""}[1m])) without (device)
+```
+
+查询容器文件系统写入速率（单位：字节/秒）：
+
+```
+sum(rate(container_fs_writes_bytes_total{image!=""}[1m])) without (device)
+```
+
