@@ -23,6 +23,7 @@
 - [Prometheus+Grafana learning report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Prometheus-Grafana-learning-report)
 - [Chaosblade Operator k8s Commands](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Chaosblade-Operator-k8s-Commands)
 - [Fault Injection Experiment Records](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Fault-Injection-Experiment-Records)
+- [cAdvisor Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/cAdvisor-Learning-Report)
 
 ### Xiaoyu Qi
 - [Kubernetes Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Kubernetes-Learning-Report-qxy)
