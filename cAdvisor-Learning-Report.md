@@ -48,5 +48,21 @@ CAdvisor是一个简单易用的工具，相比于使用Docker命令行工具，
 | container_network_receive_bytes_total  | counter | 容器网络累积接收数据总量（单位：字节） |
 | container_network_transmit_bytes_total | counter | 容器网络累积传输数据总量（单位：字节） |
 
-## 
+## 4.与Prometheus集成
 
+修改/etc/prometheus/prometheus.yml，将cAdvisor添加监控数据采集任务目标当中：
+
+```bash
+- job_name: cadvisor
+  static_configs:
+  - targets:
+    - localhost:8080
+```
+
+启动Prometheus服务：
+
+```bash
+prometheus --config.file=/etc/prometheus/prometheus.yml --storage.tsdb.path=/data/prometheus
+```
+
+启动完成后，可以在Prometheus UI中查看到当前所有的target状态。
