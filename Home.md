@@ -24,6 +24,7 @@ ChaosToolbox wiki Home
 - [Fault Injection Experiment Records](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Fault-Injection-Experiment-Records)
 - [cAdvisor Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/cAdvisor-Learning-Report)
 - [k6 Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/K6-Learning-Report)
+- [Load Testing Tools Comparing Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Load-testing-tools-comparing-report)
 
 ### Xiaoyu Qi
 - [Kubernetes Learning Report](https://github.com/XLab-Tongji/ChaosToolbox/wiki/Kubernetes-Learning-Report-qxy)
