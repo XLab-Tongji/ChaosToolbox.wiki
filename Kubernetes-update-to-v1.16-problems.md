@@ -1,6 +1,10 @@
 ### 问题一：CNI网络问题
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0c61d4b4-7287-41d0-9575-facef8b4823c/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0c61d4b4-7287-41d0-9575-facef8b4823c/Untitled.png)
+报错信息：
+
+```bash
+kube-node创建失败 Unable to update cni config: no valid networks found in /etc/cni/net.d
+```
 
 解决方法：[https://github.com/easzlab/kubeasz/issues/737](https://github.com/easzlab/kubeasz/issues/737)
 
