@@ -51,4 +51,6 @@ locust: 使用python代码定义用户行为的开源负载测试工具
 
 ![](https://k6.io/blog/static/a1726508b96a5e208dc2bc2798c16c5d/5bb53/RTTvsRPS2.webp)
 
+在这些基准测试中，Jmeter曾经是性能更高的工具之一，但是在过去的2-3年中，它的性能变得没有那么突出。而基于Python的Locust的使用越来越多。
+
 Vegeta，Apachebench，k6和Hey都非常擅长产生流量，同时将测量误差保持在相当低的水平。k6在在这些测试中都处于较为中间的位置。
